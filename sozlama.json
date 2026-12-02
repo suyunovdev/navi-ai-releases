@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "update": {
+    "url": "https://github.com/suyunovdev/navi-ai-releases/releases/latest/download/yangilanish.json",
+    "rolloutPercent": 100
+  }
+}
